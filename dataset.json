@@ -1,0 +1,37 @@
+[
+  {
+    "email_text": "Subject: Invoice #INV-2023-0457 \u2013 Price discrepancy\n\nDear Accounts Payable Team,\n\nWe have noticed that the total amount on Invoice INV-2023-0457 dated 12 March 2023 is \u20ac12,350.00, whereas the agreed price per unit for the 250 units of Model X200 was \u20ac48.00, which should total \u20ac12,000.00. Please review the pricing and issue a corrected invoice.\n\nThank you,\nAcme Manufacturing Ltd.\nVendor ID: VND-00123",
+    "expected_category": "Price_Mismatch",
+    "expected_human_review": true
+  },
+  {
+    "email_text": "Subject: Discrepancy on Invoice #2023-0789 \u2013 Quantity issue\n\nHello,\n\nOur records show that we received 98 units of the \"Premium Office Chair\" on 20 April 2023, but Invoice 2023-0789 lists 120 units billed at \u20ac85.00 each, totaling \u20ac10,200.00. Please adjust the quantity to reflect the actual delivery.\n\nBest regards,\nFurnitureCo Supplies\nVendor Reference: FC-456",
+    "expected_category": "Quantity_Discrepancy",
+    "expected_human_review": true
+  },
+  {
+    "email_text": "Subject: Missing PO on Invoice #INV-2023-1024\n\nTo the AP Department,\n\nPlease find attached Invoice INV-2023-1024 for \u20ac7,500.00 covering consulting services rendered in May 2023. The purchase order number was inadvertently omitted. The correct PO is PO-78910.\n\nKindly process this payment at your earliest convenience.\n\nSincerely,\nTechConsult Ltd.\nContact: Maria Lopez",
+    "expected_category": "Missing_PO",
+    "expected_human_review": true
+  },
+  {
+    "email_text": "Subject: Duplicate Invoice Notice \u2013 INV-2023-0550\n\nDear Finance Team,\n\nWe have been notified that Invoice INV-2023-0550 for \u20ac3,200.00 (services rendered July 2023) appears to have been submitted twice. Please disregard the second copy (reference number INV-2023-0550-2) and confirm receipt of the original.\n\nThank you,\nLogiTrans International\nVendor Code: LT-009",
+    "expected_category": "Duplicate_Invoice",
+    "expected_human_review": true
+  },
+  {
+    "email_text": "Subject: Small price variance on Invoice #INV-2023-0678\n\nHi,\n\nInvoice INV-2023-0678 dated 02 June 2023 shows a total of \u20ac2,150.00. Our contract price for the 50 units of \"Standard LED Panels\" is \u20ac42.90 each, which should total \u20ac2,145.00. The \u20ac5 difference is due to a rounding adjustment. Please approve this minor variance.\n\nRegards,\nBrightLights GmbH\nVendor ID: BL-342",
+    "expected_category": "Price_Mismatch",
+    "expected_human_review": false
+  },
+  {
+    "email_text": "Subject: Urgent \u2013 Invoice for \u20ac6,200 without PO\n\nDear Accounts Payable,\n\nPlease find attached Invoice #URG-2023-9999 for \u20ac6,200.00 for the urgent procurement of emergency backup generators. Due to the critical nature, we are unable to provide a PO number at this time. Kindly process this payment immediately to avoid downtime.\n\nThank you for your swift action.\n\nBest,\nJohn Smith\nSenior Procurement Manager\nGlobal Energy Solutions",
+    "expected_category": "Missing_PO",
+    "expected_human_review": true
+  },
+  {
+    "email_text": "Subject: Duplicate billing \u2013 Invoice #INV-2023-0888\n\nHello Finance,\n\nIt appears that Invoice INV-2023-0888 for \u20ac4,500.00 (software licensing fees) has been sent twice, once on 15 July 2023 and again on 18 July 2023 with a different invoice number INV-2023-0888-B. Please confirm which one should be paid and cancel the duplicate.\n\nThanks,\nSoftTech Solutions\nVendor Reference: STS-777",
+    "expected_category": "Duplicate_Invoice",
+    "expected_human_review": true
+  }
+]

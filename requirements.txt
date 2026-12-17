@@ -1,0 +1,6 @@
+groq
+tavily-python>=0.7.12
+fastapi
+pydantic
+python-dotenv
+uvicorn
